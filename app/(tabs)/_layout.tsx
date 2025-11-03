@@ -24,9 +24,45 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="explore"
+        name= "Bài3"
         options={{
-          title: 'Explore',
+          title: 'Bài3',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name= "Bài4"
+        options={{
+          title: 'Bài4',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+        }}
+        
+      />
+      <Tabs.Screen
+        name= "Bài5"
+        options={{
+          title: 'Bài5',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name= "Bài6"
+        options={{
+          title: 'Bài6',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name= "Bài7"
+        options={{
+          title: 'Bài7',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name= "Bài10"
+        options={{
+          title: 'Bài10',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
         }}
       />
